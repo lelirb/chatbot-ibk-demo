@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Chatbot Corporativo - Interbank</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="background-simulator">
+        <div class="nav-simulator">
+            <div class="logo-text"><img src="ibk.png" height="40"></div>
+            <div class="nav-links">Personas | Empresas</div>
+        </div>
+        <div class="hero-content">
+            <h1>Es tiempo de ir por más</h1>
+            <p>Innovación en gestión de espacios y arquitectura.</p>
+            <button class="fake-cta">Conoce más</button>
+        </div>
+    </div>
+    <script type="text/javascript">
+        (function(d, t) {
+            var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+            v.onload = function() {
+              window.voiceflow.chat.load({
+                verify: { projectID: '6959a7b57cc581c42f0f46ff' },
+                url: 'https://general-runtime.voiceflow.com',
+                versionID: 'production',
+                voice: {
+                  url: "https://runtime-api.voiceflow.com"
+                }
+              });
+            }
+            v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
+        })(document, 'script');
+      </script>
+</body>
+</html>
